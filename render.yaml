@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: automation-legends-evidence-first-triage
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
