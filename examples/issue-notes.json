@@ -1,0 +1,9 @@
+{
+  "goal": "Decide whether a failed export should be investigated this week.",
+  "issue_notes": [
+    { "source": "run-184 trace", "fact": "The export stopped after the third file.", "confidence": "high" },
+    { "source": "operator note", "fact": "No customer data was sent after the pause.", "confidence": "medium" }
+  ],
+  "proposed_triage": "Investigate the storage timeout before retrying the export.",
+  "open_questions": ["Was the storage token rotated before run-184?"]
+}

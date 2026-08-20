@@ -1,0 +1,14 @@
+{
+  "name": "@automation-legends/evidence-first-triage-starter",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A dependency-free, reviewable triage brief starter for AI-agent builders.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node scripts/demo.mjs",
+    "check": "node --check core.mjs && node --check server.mjs && node --check scripts/demo.mjs"
+  }
+}
